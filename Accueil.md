@@ -1,0 +1,137 @@
+Sur ce wiki, je note les idées en vrac, plutôt que d'ouvrir des tas de ticket sans description voir sans avenir.
+
+## Idées en vrac
+
+- Inscrire un scout dans une troupe sans le mettre dans une patrouille.
+
+- Gérer le sexe et l'âge min-max par rôle et non par type d'unité. Permettre notamment n'importe quel âge pour les aumôniers…
+
+- Les vidéos sont elles supportées ? les diapos ? Picasa ? Flickr ?
+
+- Cohérence des dates d'activités. debut < fin.
+
+- Gérer le type date de SQLite dans l'adapter.
+
+- Faire une page d'édition globale des effectifs d'une unité, à une date. Genre un widget Vue qui permet de glisser déposer les individus dans des patrouilles, de réordonner, etc. Remplacer les assistants par une seul page plus dynamique et plus transactionnelle (tout d'un coup, à une même date).
+
+- Intégrer avec un système de liste de diffusion : maintenir des listes maitrise, hp, troupe, patrouille, aines, etc.
+
+- Envoyer les logs dans un centralisateur de logs
+
+- Associer une description à une édition de gazette PDF.
+
+- Créer un WEP pour chaque patrouille
+
+- Passer l'éditeur de calendrier à `input type=datetime`
+
+- Gérer le cas d'unités libres, genre un groupe avec un CG et une PL, sans troupe.
+
+- Ajouter un lien arbitraire dans le menu d'unité, dans le menu en bas. (ex: pointer vers un article de la gazette)
+
+- Passer le visionneur de photo à lightbox, avec raccourcis clavier, etc.
+
+- Page d'accueil d'unité : bloc article ? bloc édito ?
+
+- Gérer les documents video : insérer une vidéo YouTube (pour intégrer la vidéo) en PJ d'activité, en article de blog
+
+- Passer à Markdown partout (gérer Text_Wiki en compat). Cf Parsedown et HTML purifier.
+
+- Aperçu dans l'éditeur markdown (blog, wiki, etc.)
+
+- Penser les scénarios d'un site de patrouille, mono unité. Après tout, un strass est toujours d'abord le site d'une seule unité (un groupe, une troupe, un clan, une patrouille) et ensuite de ses sous-unités (troupe/cie du groupe, équipe du clan, etc.)
+
+- Préinscription (cf. http://www.groupe-st-louis.com/inscription-au-groupe-saint-louis/) : C'est en fait une simple page de comm avec un formulaire de préinscription + notifications au chefs d'unité.
+
+- Intégration Céphée, NEXT. Via l'import CSV. Récupérer le fichier, présenter un aperçu des effectifs, demander une date d'effet et valider.
+
+- Documenter la création de style.
+
+- Personnaliser le calendrier d'une année (genre thème pirate, avec un texte et une illustration). Ça peut plus simplement être associer un article de gazette en tête de calendrier.
+
+- Statistique de stockage : présenter une barre façon smartphone avec données, photos, documents.
+
+- Proposer un mur (dashboard) pour le chef ou le scout qui se connecte : mes prochaines activités, les dernières photos envoyée, les articles de ma gazette, etc.
+
+- Carte des lieux de camps avec OpenStreetMap. Mais faudrait passer à PostGIS pour ça non ?
+
+- Assistant d'envoi de fichier lourd, avec barre de progression. Rien que pour le retour visuel.
+
+- Virer Dojo et passer à VueJS.
+
+- Expiration des URL des statiques avec webassets
+
+- Chargement de CSS asynchrone (avec la police notamment)
+
+
+
+## Scénario à implémenter/tester
+
+- Inscrire un ancien
+
+- Inscrire un actif (à deux postes)
+
+- Promouvoir un actif (et clore son poste précédent)
+
+- Monter un louveteau
+
+- Inscrire à un poste précédent
+
+- Prévoir une activité dans ses unités
+
+- Enregistrer une activité passée
+
+- Renvoyer une photo
+
+- Un nouveau s'inscrit sur le site.
+
+- Un scout s'inscrit sur le site
+
+- Un ancien s'inscrit sur le site
+
+- Un scout s'enregistre sur le site, mais il a une adresse électronique partagée avec ses frères.
+
+- Joindre un fichier PDF à une activité
+
+- Joindre une image à une activité
+
+- Supprimer une pièce jointe d'une activité
+
+- Deux troupes enregistrent un Camp HP 2014
+
+- Un admin supprime un commentaire d'une photo
+
+- un admin éditer un commentaire d'une photo
+
+- Un VP s'inscrit sur le site
+
+- Un cheftaine active s'inscrit sur le site
+
+- Un ancien s'inscrit sur le site
+
+- Un papa s'inscrit sur le site
+
+- Un homonyme s'inscrit à la place d'un autre
+
+- Un chef de clan valide une inscription sans être admin
+
+- Inscrire un nouveau dans une unité depuis sa fiche
+
+- Promouvoir un actif depuis sa fiche
+
+- Clore l'inscription d'un actif depuis sa fiche
+
+- Inscrire une Bagheera
+
+- SUDO de soi même, d'un membre, d'un non membre
+
+- Attacher, éditer, supprimer une nouvelle pièce jointe
+
+- Attacher, éditer, détacher un document à une activité
+
+- Un scout écrit dans la gazette de troupe
+
+- Un chef valide un article d'un scout
+
+- Un chef écrit un article dans la gazette d'une patrouille
+
+- Une jeannette veut écrire dans la gazette de la troupe, pas de lien
