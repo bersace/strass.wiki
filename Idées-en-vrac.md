@@ -58,6 +58,29 @@
 
 - Chargement de CSS asynchrone (avec la police notamment)
 
+- Passer les icônes à font awesome
+
+- Gérer les CSS et JS minifiés
+
+- Pour les statics, ajouter `Expires`, gérer `If-Modified-Since`.
+
+- Mise en page fluide du mobile à l'écran rétina avec KNACSS
+
+- command Docker : vaccum : vaccuum de la base SQLite + tronquer le journal système.
+
+- Appliquer la rotation des photos
+
+- Pouser dans l'image Docker une version fixe et explicite. Genre une date. Voir ce que propose Docker Automated Builds.
+
+- Remplacer les pages vide par de la doc en ligne, uniquement pour les ayants droits.
+
+- Docker: umask 0022 ? `STRASS_GID` ?
+
+- Remanier radicalement la gestions des `composants` de styles. Être plus KISS : simplement injecter des `Stylesheets` : `web`, `mail`, `async`, `inline`, `fontawesome`, `knacss`. Et gérer minification, expiration d'URL, etc.
+
+- Exécuter les tests unitaires en dév.
+
+- Exécuter les tests fonctionnels en dév avec Docker.
 
 
 ## Scénario à implémenter/tester
