@@ -1,46 +1,26 @@
+# Fonctionnalités
+
 - Inscrire un scout dans une troupe sans le mettre dans une patrouille.
-
-- Gérer le sexe et l'âge min-max par rôle et non par type d'unité. Permettre notamment n'importe quel âge pour les aumôniers…
-
-- Les vidéos sont elles supportées ? les diapos ? Picasa ? Flickr ?
-
-- Cohérence des dates d'activités. debut < fin.
-
-- Gérer le type date de SQLite dans l'adapter.
 
 - Faire une page d'édition globale des effectifs d'une unité, à une date. Genre un widget Vue qui permet de glisser déposer les individus dans des patrouilles, de réordonner, etc. Remplacer les assistants par une seul page plus dynamique et plus transactionnelle (tout d'un coup, à une même date).
 
 - Intégrer avec un système de liste de diffusion : maintenir des listes maitrise, hp, troupe, patrouille, aines, etc.
 
-- Envoyer les logs dans un centralisateur de logs
-
 - Associer une description à une édition de gazette PDF.
 
-- Créer un WEP pour chaque patrouille
-
-- Passer l'éditeur de calendrier à `input type=datetime`
-
-- Gérer le cas d'unités libres, genre un groupe avec un CG et une PL, sans troupe.
+- Créer un WEP pour chaque patrouille. Passer le select en mode case à cocher pour bien distinguer. Ajouter une bascule "Créer une activité groupée" si plusieurs unités sont sélectionnée. Bascule à non par défaut.
 
 - Ajouter un lien arbitraire dans le menu d'unité, dans le menu en bas. (ex: pointer vers un article de la gazette)
 
-- Passer le visionneur de photo à lightbox, avec raccourcis clavier, etc.
+- Gérer le cas d'unités libres, genre un groupe avec un CG et une PL, sans troupe.
 
 - Page d'accueil d'unité : bloc article ? bloc édito ?
-
-- Gérer les documents video : insérer une vidéo YouTube (pour intégrer la vidéo) en PJ d'activité, en article de blog
-
-- Passer à Markdown partout (gérer Text_Wiki en compat). Cf Parsedown et HTML purifier.
-
-- Aperçu dans l'éditeur markdown (blog, wiki, etc.)
 
 - Penser les scénarios d'un site de patrouille, mono unité. Après tout, un strass est toujours d'abord le site d'une seule unité (un groupe, une troupe, un clan, une patrouille) et ensuite de ses sous-unités (troupe/cie du groupe, équipe du clan, etc.)
 
 - Préinscription (cf. http://www.groupe-st-louis.com/inscription-au-groupe-saint-louis/) : C'est en fait une simple page de comm avec un formulaire de préinscription + notifications au chefs d'unité.
 
 - Intégration Céphée, NEXT. Via l'import CSV. Récupérer le fichier, présenter un aperçu des effectifs, demander une date d'effet et valider.
-
-- Documenter la création de style.
 
 - Personnaliser le calendrier d'une année (genre thème pirate, avec un texte et une illustration). Ça peut plus simplement être associer un article de gazette en tête de calendrier.
 
@@ -50,7 +30,34 @@
 
 - Carte des lieux de camps avec OpenStreetMap. Mais faudrait passer à PostGIS pour ça non ?
 
+
+
+# UX
+
+- Gérer le sexe et l'âge min-max par rôle et non par type d'unité. Permettre notamment n'importe quel âge pour les aumôniers…
+
+- Cohérence des dates d'activités. debut < fin.
+
+- Passer l'éditeur de calendrier à `input type=datetime`
+
+- Passer le visionneur de photo à lightbox, avec raccourcis clavier, etc.
+
+- Gérer les documents video : insérer une vidéo YouTube (pour intégrer la vidéo) en PJ d'activité, en article de blog
+
+- Aperçu dans l'éditeur markdown (blog, wiki, etc.)
+
 - Assistant d'envoi de fichier lourd, avec barre de progression. Rien que pour le retour visuel.
+
+- Appliquer la rotation des photos
+
+
+# Technique
+
+- Envoyer les logs système dans un centralisateur de logs.
+
+- Passer à Markdown partout. Cf Parsedown et HTML purifier. Gérer Text_Wiki en compat, notamment pour les vieux articles. Aider à la migration vers Markdown.
+
+- Documenter la création de style. Fournir un style vide de base.
 
 - Virer Dojo et passer à VueJS.
 
@@ -64,11 +71,13 @@
 
 - Pour les statics, ajouter `Expires`, gérer `If-Modified-Since`.
 
+- Versionner la compat des styles. En cas d'incompatibilité, rebasculer sur le thème par défaut.
+
 - Mise en page fluide du mobile à l'écran rétina avec KNACSS
 
 - command Docker : vaccum : vaccuum de la base SQLite + tronquer le journal système.
 
-- Appliquer la rotation des photos
+- Gérer le type date de SQLite dans l'adapter.
 
 - Pouser dans l'image Docker une version fixe et explicite. Genre une date. Voir ce que propose Docker Automated Builds.
 
@@ -83,7 +92,7 @@
 - Exécuter les tests fonctionnels en dév avec Docker.
 
 
-## Scénario à implémenter/tester
+# Scénario à implémenter/tester
 
 - Inscrire un ancien
 
