@@ -1,5 +1,3 @@
-## Idées en vrac
-
 - Inscrire un scout dans une troupe sans le mettre dans une patrouille.
 
 - Gérer le sexe et l'âge min-max par rôle et non par type d'unité. Permettre notamment n'importe quel âge pour les aumôniers…
