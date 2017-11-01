@@ -1,1 +1,1 @@
-Welcome to the strass wiki!
+Sur ce wiki, je note les idées en vrac, plutôt que d'ouvrir des tas de ticket sans description voir sans avenir.
