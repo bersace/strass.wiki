@@ -1,5 +1,3 @@
-Sur ce wiki, je note les idées en vrac, plutôt que d'ouvrir des tas de ticket sans description voir sans avenir.
-
 ## Idées en vrac
 
 - Inscrire un scout dans une troupe sans le mettre dans une patrouille.
