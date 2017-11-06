@@ -2,7 +2,7 @@
 
 - Inscrire un scout dans une troupe sans le mettre dans une patrouille.
 
-- Ajouter une unité avec un site dédié (souvent la troupe ou le clan). Ajouter un attribut `external_url` et rediriger violemment vers le site si défini.
+- Ajouter une unité avec un site dédié (souvent la troupe ou le clan). Ajouter un attribut `external_url` et rediriger violemment vers le site si défini. Comment éditer l'unité si on redirige directement ?
 
 - Faire une page d'édition globale des effectifs d'une unité, à une date. Genre un widget Vue qui permet de glisser déposer les individus dans des patrouilles, de réordonner, etc. Remplacer les assistants par une seul page plus dynamique et plus transactionnelle (tout d'un coup, à une même date).
 
