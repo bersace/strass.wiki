@@ -57,6 +57,8 @@
 
 # Technique
 
+- Forcer le cache des navigateurs pour les fichiers (photos, pdf, etc.) avec `?datededernierenvoi`, si possible depuis la base plutôt que depuis le fichier.
+
 - Envoyer les logs système dans un centralisateur de logs.
 
 - Passer à Markdown partout. Cf Parsedown et HTML purifier. Gérer Text_Wiki en compat, notamment pour les vieux articles. Aider à la migration vers Markdown.
