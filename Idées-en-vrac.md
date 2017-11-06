@@ -67,7 +67,9 @@
 
 - Expiration des URL des statiques avec webassets
 
-- Chargement de CSS asynchrone (avec la police notamment)
+- Chargement de CSS asynchrone (avec la police notamment), voir `link rel="preload"`.
+
+- Injecter inline plus de CSS, layout ?
 
 - Passer les icônes à font awesome
 
