@@ -34,6 +34,8 @@
 
 # UX
 
+- Éviter à tout prix des pages vides
+
 - Gérer le sexe et l'âge min-max par rôle et non par type d'unité. Permettre notamment n'importe quel âge pour les aumôniers…
 
 - Cohérence des dates d'activités. debut < fin.
