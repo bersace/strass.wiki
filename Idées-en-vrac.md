@@ -83,8 +83,6 @@
 
 - Remplacer les pages vide par de la doc en ligne, uniquement pour les ayants droits.
 
-- Docker: umask 0022 ? `STRASS_GID` ?
-
 - Remanier radicalement la gestions des `composants` de styles. Être plus KISS : simplement injecter des `Stylesheets` : `web`, `mail`, `async`, `inline`, `fontawesome`, `knacss`. Et gérer minification, expiration d'URL, etc.
 
 - Exécuter les tests unitaires en dév.
