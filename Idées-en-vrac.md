@@ -93,6 +93,8 @@
 
 - Exécuter les tests fonctionnels en dév avec Docker.
 
+- Vérifer la génération d'aperçu du site dans les navigateurs
+
 
 # Scénario à implémenter/tester
 
