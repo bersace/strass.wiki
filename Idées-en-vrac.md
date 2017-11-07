@@ -54,6 +54,8 @@
 
 - Appliquer la rotation des photos
 
+- Afficher un petit insigne RS, CR, RP voire EP et scout
+
 
 # Technique
 
