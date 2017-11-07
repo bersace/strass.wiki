@@ -59,15 +59,11 @@
 
 # Technique
 
-- Forcer le cache des navigateurs pour les fichiers (photos, pdf, etc.) avec `?datededernierenvoi`, si possible depuis la base plutôt que depuis le fichier.
-
 - Envoyer les logs système dans un centralisateur de logs.
 
 - Passer à Markdown partout. Cf Parsedown et HTML purifier. Gérer Text_Wiki en compat, notamment pour les vieux articles. Aider à la migration vers Markdown.
 
 - Virer Dojo et passer à VueJS.
-
-- Expiration des URL des statiques avec webassets
 
 - Chargement de CSS asynchrone (avec la police notamment), voir `link rel="preload"`.
 
@@ -76,10 +72,6 @@
 - Passer les icônes à font awesome
 
 - Gérer les CSS et JS minifiés
-
-- Pour les statics, ajouter `Expires`, gérer `If-Modified-Since`.
-
-- Versionner la compat des styles. En cas d'incompatibilité, rebasculer sur le thème par défaut.
 
 - Mise en page fluide du mobile à l'écran rétina avec KNACSS
 
@@ -91,7 +83,7 @@
 
 - Remplacer les pages vide par de la doc en ligne, uniquement pour les ayants droits.
 
-- Remanier radicalement la gestions des `composants` de styles. Être plus KISS : simplement injecter des `Stylesheets` : `web`, `mail`, `async`, `inline`, `fontawesome`, `knacss`. Et gérer minification, expiration d'URL, etc.
+- Remanier radicalement la gestions des `composants` de styles. Être plus KISS : simplement injecter des `Stylesheets` : `web`, `mail`, `async`, `inline`, `fontawesome`, `knacss`.
 
 - Vérifer la génération d'aperçu du site dans les navigateurs
 
