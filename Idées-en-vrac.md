@@ -65,8 +65,6 @@
 
 - Passer à Markdown partout. Cf Parsedown et HTML purifier. Gérer Text_Wiki en compat, notamment pour les vieux articles. Aider à la migration vers Markdown.
 
-- Documenter la création de style. Fournir un style vide de base.
-
 - Virer Dojo et passer à VueJS.
 
 - Expiration des URL des statiques avec webassets
@@ -89,15 +87,11 @@
 
 - Gérer le type date de SQLite dans l'adapter.
 
-- Pouser dans l'image Docker une version fixe et explicite. Genre une date. Voir ce que propose Docker Automated Builds.
+- Pousser dans l'image Docker une version fixe et explicite. Genre une date. Voir ce que propose Docker Automated Builds.
 
 - Remplacer les pages vide par de la doc en ligne, uniquement pour les ayants droits.
 
 - Remanier radicalement la gestions des `composants` de styles. Être plus KISS : simplement injecter des `Stylesheets` : `web`, `mail`, `async`, `inline`, `fontawesome`, `knacss`. Et gérer minification, expiration d'URL, etc.
-
-- Exécuter les tests unitaires en dév.
-
-- Exécuter les tests fonctionnels en dév avec Docker.
 
 - Vérifer la génération d'aperçu du site dans les navigateurs
 
