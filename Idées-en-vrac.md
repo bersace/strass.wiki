@@ -36,6 +36,8 @@
 
 # UX
 
+- Prédéfinir des activités : WE, WEP, Camp, Sortie, etc. Éviter des WET nommés « Week-end de patrouille ».
+
 - Formulaire de connexion sur les 403
 
 - Éviter à tout prix des pages vides
