@@ -84,3 +84,5 @@
 - Remanier radicalement la gestions des `composants` de styles. Être plus KISS : simplement injecter des `Stylesheets` : `web`, `mail`, `async`, `inline`, `fontawesome`, `knacss`.
 
 - Vérifer la génération d'aperçu du site dans les navigateurs
+
+- Passer les tests fonctionnels à pytest
