@@ -52,8 +52,6 @@
 
 - Assistant d'envoi de fichier lourd, avec barre de progression. Rien que pour le retour visuel.
 
-- Appliquer la rotation des photos
-
 - Afficher un petit insigne RS, CR, RP voire EP et scout
 
 
@@ -67,7 +65,7 @@
 
 - Chargement de CSS asynchrone (avec la police notamment), voir `link rel="preload"`.
 
-- Injecter inline plus de CSS, layout ?
+- Injecter dans inline plus de CSS, layout ?
 
 - Passer les icônes à font awesome
 
