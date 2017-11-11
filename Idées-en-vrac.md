@@ -26,6 +26,8 @@
 
 - Vérifer la génération d'aperçu du site dans les navigateurs
 
+- statics: Gérer les requêtes byterange pour récupérer la fin d'une photo
+
 
 # UX
 
