@@ -35,6 +35,8 @@
 
 - Faire une page d'édition globale des effectifs d'une unité, à une date. Genre un widget Vue qui permet de glisser déposer les individus dans des patrouilles, de réordonner, etc. Remplacer les assistants par une seul page plus dynamique et plus transactionnelle (tout d'un coup, à une même date).
 
+- Dans les photos, ajoute link="next" pour précharger la page suivante ?
+
 - Passer le visionneur de photo à lightbox, avec raccourcis clavier, etc.
 
 - Placer les liens d'administrations avec un menu ⚙️ contextuel.
