@@ -27,13 +27,44 @@
 - Vérifer la génération d'aperçu du site dans les navigateurs
 
 
-# Fonctionnalités
+# UX
 
-- Inscrire un scout dans une troupe sans le mettre dans une patrouille.
+- Passer les champs date à `input type=datetime`
+
+- Prédéfinir des activités : WE, WEP, Camp, Sortie, etc. Éviter des WET nommés « Week-end de patrouille ».
+
+- Faire une page d'édition globale des effectifs d'une unité, à une date. Genre un widget Vue qui permet de glisser déposer les individus dans des patrouilles, de réordonner, etc. Remplacer les assistants par une seul page plus dynamique et plus transactionnelle (tout d'un coup, à une même date).
+
+- Passer le visionneur de photo à lightbox, avec raccourcis clavier, etc.
+
+- Placer les liens d'administrations avec un menu ⚙️ contextuel.
+
+- Masquer les liens vers les pages inadaptées dans la version mobile ?
+
+- Aperçu dans l'éditeur markdown (blog, wiki, etc.)
+
+- Formulaire de connexion sur les 403
+
+- Repenser les pages pour ne jamais avoir de page vides.
+
+- Remplacer les pages vide par de la doc en ligne, uniquement pour les ayants droits.
+
+- Gérer le sexe et l'âge min-max par rôle et non par type d'unité. Permettre notamment n'importe quel âge pour les aumôniers…
+
+- Cohérence des dates d'activités. debut < fin.
+
+- Gérer les documents video : insérer une vidéo YouTube (pour intégrer la vidéo) en PJ d'activité, en article de blog
+
+- Assistant d'envoi de fichier lourd, avec barre de progression. Rien que pour le retour visuel.
+
+- Afficher un petit insigne RS, CR, RP voire EP et scout
+
+
+# Fonctionnalités
 
 - Ajouter une unité avec un site dédié (souvent la troupe ou le clan). Ajouter un attribut `external_url` et rediriger violemment vers le site si défini. Comment éditer l'unité si on redirige directement ?
 
-- Faire une page d'édition globale des effectifs d'une unité, à une date. Genre un widget Vue qui permet de glisser déposer les individus dans des patrouilles, de réordonner, etc. Remplacer les assistants par une seul page plus dynamique et plus transactionnelle (tout d'un coup, à une même date).
+- Inscrire un scout dans une troupe sans le mettre dans une patrouille.
 
 - Intégrer avec un système de liste de diffusion : maintenir des listes maitrise, hp, troupe, patrouille, aines, etc.
 
@@ -60,31 +91,3 @@
 - Proposer un mur (dashboard) pour le chef ou le scout qui se connecte : mes prochaines activités, les dernières photos envoyée, les articles de ma gazette, etc.
 
 - Carte des lieux de camps avec OpenStreetMap. Mais faudrait passer à PostGIS pour ça non ?
-
-
-
-# UX
-
-- Prédéfinir des activités : WE, WEP, Camp, Sortie, etc. Éviter des WET nommés « Week-end de patrouille ».
-
-- Formulaire de connexion sur les 403
-
-- Éviter à tout prix des pages vides.
-
-- Remplacer les pages vide par de la doc en ligne, uniquement pour les ayants droits.
-
-- Gérer le sexe et l'âge min-max par rôle et non par type d'unité. Permettre notamment n'importe quel âge pour les aumôniers…
-
-- Cohérence des dates d'activités. debut < fin.
-
-- Passer l'éditeur de calendrier à `input type=datetime`
-
-- Passer le visionneur de photo à lightbox, avec raccourcis clavier, etc.
-
-- Gérer les documents video : insérer une vidéo YouTube (pour intégrer la vidéo) en PJ d'activité, en article de blog
-
-- Aperçu dans l'éditeur markdown (blog, wiki, etc.)
-
-- Assistant d'envoi de fichier lourd, avec barre de progression. Rien que pour le retour visuel.
-
-- Afficher un petit insigne RS, CR, RP voire EP et scout
