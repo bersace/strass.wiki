@@ -1,32 +1,30 @@
 # Technique
 
-- Envoyer les logs système dans un centralisateur de logs.
-
-- Passer à Markdown partout. Cf Parsedown et HTML purifier. Gérer Text_Wiki en compat, notamment pour les vieux articles. Aider à la migration vers Markdown.
-
-- Virer Dojo et passer à VueJS.
-
 - Chargement de CSS asynchrone (avec la police notamment), voir `link rel="preload"`.
 
 - Injecter dans inline plus de CSS, layout ?
 
-- Passer les icônes à font awesome
+- Passer les icônes à font `awesome`
 
 - Gérer les CSS et JS minifiés
 
 - Mise en page fluide du mobile à l'écran rétina avec KNACSS
 
+- Passer à Markdown partout. Cf Parsedown et HTML purifier. Gérer Text_Wiki en compat, notamment pour les vieux articles. Aider à la migration vers Markdown.
+
+- Virer Dojo et passer à VueJS.
+
 - command Docker : vaccum : vaccuum de la base SQLite + tronquer le journal système.
+
+- Passer les tests fonctionnels à pytest
 
 - Gérer le type date de SQLite dans l'adapter.
 
 - Pousser dans l'image Docker une version fixe et explicite. Genre une date. Voir ce que propose Docker Automated Builds.
 
-- Remanier radicalement la gestions des `composants` de styles. Être plus KISS : simplement injecter des `Stylesheets` : `web`, `mail`, `async`, `inline`, `fontawesome`, `knacss`.
+- Envoyer les logs système dans un centralisateur de logs.
 
 - Vérifer la génération d'aperçu du site dans les navigateurs
-
-- Passer les tests fonctionnels à pytest
 
 
 # Fonctionnalités
