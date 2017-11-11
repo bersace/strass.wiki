@@ -40,7 +40,9 @@
 
 - Formulaire de connexion sur les 403
 
-- Éviter à tout prix des pages vides
+- Éviter à tout prix des pages vides.
+
+- Remplacer les pages vide par de la doc en ligne, uniquement pour les ayants droits.
 
 - Gérer le sexe et l'âge min-max par rôle et non par type d'unité. Permettre notamment n'importe quel âge pour les aumôniers…
 
@@ -82,8 +84,6 @@
 - Gérer le type date de SQLite dans l'adapter.
 
 - Pousser dans l'image Docker une version fixe et explicite. Genre une date. Voir ce que propose Docker Automated Builds.
-
-- Remplacer les pages vide par de la doc en ligne, uniquement pour les ayants droits.
 
 - Remanier radicalement la gestions des `composants` de styles. Être plus KISS : simplement injecter des `Stylesheets` : `web`, `mail`, `async`, `inline`, `fontawesome`, `knacss`.
 
