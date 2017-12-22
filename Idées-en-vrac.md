@@ -63,6 +63,8 @@
 
 - Afficher un petit insigne RS, CR, RP voire EP et scout
 
+- Prévoir une activité : masquer le champs Intitulé avec un dérouleur.
+
 
 # Fonctionnalités
 
