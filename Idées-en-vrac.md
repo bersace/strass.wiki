@@ -6,7 +6,7 @@
 
 - Passer les icônes à font `awesome`
 
-- Gérer les CSS et JS minifiés
+- Minifier les CSS et JS.
 
 - Mise en page fluide du mobile à l'écran rétina avec KNACSS
 
